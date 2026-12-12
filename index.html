@@ -426,6 +426,22 @@ button{cursor:pointer;border:none;background:none;font-family:inherit}
   width:1px;height:30px;
   background:linear-gradient(to bottom,transparent,rgba(110,62,140,.35),transparent);
 }
+@media(max-width:768px){
+  .couple-block{
+    flex-direction:column;
+    gap:1.1rem;
+  }
+  .csep{
+    flex-direction:row;
+    gap:.85rem;
+    padding-top:0;
+  }
+  .csep-line{
+    width:38px;
+    height:1px;
+    background:linear-gradient(to right,transparent,rgba(110,62,140,.35),transparent);
+  }
+}
 
 /* Ceremony Badge */
 .hero-badge{
