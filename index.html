@@ -459,6 +459,9 @@ button{cursor:pointer;border:none;background:none;font-family:inherit}
 
 .hero-deets{animation:hfade .9s ease .78s both;position:relative;z-index:2;text-align:center}
 .hdate{font-family:'Playfair Display',serif;font-size:clamp(1.1rem,3.4vw,1.5rem);letter-spacing:.05em;color:var(--text);font-weight:700;margin-bottom:.25rem}
+.hdate-hijri{font-family:'Playfair Display',serif;font-size:clamp(1.02rem,3.1vw,1.35rem);letter-spacing:.05em;color:var(--text);font-weight:400;font-style:normal;margin-top:.65rem;padding-top:.65rem;margin-bottom:.5rem;position:relative}
+.hdate-hijri::before{content:'';position:absolute;top:0;left:50%;transform:translateX(-50%);width:76px;height:1px;background:linear-gradient(to right,transparent,rgba(110,62,140,.32),transparent)}
+.hijri-ar{font-family:'Amiri',serif;font-style:normal;font-weight:700;direction:rtl;unicode-bidi:isolate;margin-left:.25em}
 .hvenue{font-family:'Cormorant Garamond',serif;font-size:clamp(.9rem,2.5vw,1.1rem);letter-spacing:.04em;color:var(--text2);font-style:italic}
 .hdot{color:rgba(110,62,140,.4);margin:0 .5em}
 
@@ -499,6 +502,8 @@ button{cursor:pointer;border:none;background:none;font-family:inherit}
 .sr-and{font-family:'Playfair Display',serif;font-style:italic;font-size:1rem;color:var(--text2);margin:.2rem 0}
 .sr-divider{height:1px;background:linear-gradient(to right,transparent,rgba(110,62,140,.35),transparent);margin:1rem auto;width:70%}
 .sr-date{font-family:'Playfair Display',serif;font-size:clamp(1.1rem,3.4vw,1.45rem);color:var(--text);font-weight:600;letter-spacing:.05em;margin-bottom:.25rem}
+.sr-hijri{font-family:'Playfair Display',serif;font-size:clamp(1rem,3.1vw,1.3rem);color:var(--text);font-weight:400;font-style:normal;letter-spacing:.04em;margin-top:.55rem;padding-top:.55rem;margin-bottom:.45rem;position:relative}
+.sr-hijri::before{content:'';position:absolute;top:0;left:50%;transform:translateX(-50%);width:64px;height:1px;background:linear-gradient(to right,transparent,rgba(110,62,140,.28),transparent)}
 .sr-time{font-family:'Cormorant Garamond',serif;font-size:clamp(.95rem,2.8vw,1.15rem);color:var(--purple);letter-spacing:.05em;margin-bottom:.2rem;font-weight:600}
 .sr-venue{font-family:'Cormorant Garamond',serif;font-size:clamp(.88rem,2.4vw,1.02rem);color:var(--text2);font-style:italic}
 
@@ -592,6 +597,15 @@ button{cursor:pointer;border:none;background:none;font-family:inherit}
   font-family:'Playfair Display',serif;
   font-size:clamp(1.15rem,3.4vw,1.4rem);color:var(--text);
   font-weight:700;line-height:1.35;margin-bottom:.15rem;
+}
+.det-val-hijri{
+  font-family:'Playfair Display',serif;
+  font-size:clamp(.96rem,2.8vw,1.15rem);color:var(--text);
+  font-weight:400;line-height:1.45;margin-top:.6rem;padding-top:.55rem;position:relative;
+}
+.det-val-hijri::before{
+  content:'';position:absolute;top:0;left:50%;transform:translateX(-50%);
+  width:56px;height:1px;background:linear-gradient(to right,transparent,rgba(110,62,140,.28),transparent);
 }
 .det-sub{
   font-family:'Cormorant Garamond',serif;font-size:.95rem;
@@ -1043,7 +1057,7 @@ footer::before{
       <div class="gf-date-monogram">
         <div class="gf-date-box">
           <span class="gf-d-num">21</span>
-          <span class="gf-d-txt">DECEMBER 2026<br>MONDAY</span>
+          <span class="gf-d-txt">DECEMBER 2026<br>MONDAY<span style="display:block;margin-top:.32rem;padding-top:.32rem;border-top:1px solid rgba(110,62,140,.22);font-weight:400">12 RAJAB 1448 AH</span></span>
         </div>
         <div class="gf-monogram">
           <svg viewBox="0 0 100 100" width="68" height="68">
@@ -1128,6 +1142,7 @@ footer::before{
     <!-- Event details -->
     <div class="hero-deets">
       <p class="hdate">Monday, 21 December 2026</p>
+      <p class="hdate-hijri">12 Rajab 1448 AH · <span class="hijri-ar">١٢ رجب ١٤٤٨ هـ</span></p>
       <p class="hvenue">At 3:30 PM<span class="hdot">·</span>Uliyil Juma Masjid</p>
     </div>
 
@@ -1156,6 +1171,7 @@ footer::before{
           <p class="sr-names">Fathima Nazeer</p>
           <div class="sr-divider"></div>
           <p class="sr-date">Monday, 21 December 2026</p>
+          <p class="sr-hijri">12 Rajab 1448 AH · <span class="hijri-ar">١٢ رجب ١٤٤٨ هـ</span></p>
           <p class="sr-time">At 3:30 PM</p>
           <p class="sr-venue">Uliyil Juma Masjid</p>
         </div>
@@ -1199,6 +1215,7 @@ footer::before{
           </span>
           <span class="det-lbl">Date</span>
           <span class="det-val">Monday<br>21 December 2026</span>
+          <span class="det-val-hijri">12 Rajab 1448 AH · <span class="hijri-ar">١٢ رجب ١٤٤٨ هـ</span></span>
         </div>
         <div class="det-item">
           <span class="det-ico2" aria-label="Time">
@@ -1274,7 +1291,7 @@ footer::before{
       </div>
       <div class="venue-body">
         <h3 class="v-name">Uliyil Juma Masjid</h3>
-        <p class="v-addr">Monday, 21 December 2026 · 3:30 PM<br>Join us at the Masjid to celebrate this blessed occasion</p>
+        <p class="v-addr">Monday, 21 December 2026 (12 Rajab 1448 AH) · 3:30 PM<br>Join us at the Masjid to celebrate this blessed occasion</p>
         <a href="https://maps.app.goo.gl/zXyjytGknzmV7Kwy8"
            target="_blank" rel="noopener noreferrer" class="map-btn" id="dir-btn">
           📍 &nbsp;Get Directions
@@ -1347,7 +1364,7 @@ footer::before{
     <p class="ft-tag">United in Faith · Forever &amp; Always</p>
     <div class="ft-rule"></div>
     <div class="ft-det">
-      <p>Nikkah Ceremony · Monday, 21 December 2026</p>
+      <p>Nikkah Ceremony · Monday, 21 December 2026 (12 Rajab 1448 AH)</p>
       <p>At 3:30 PM · Uliyil Juma Masjid</p>
     </div>
     <p class="ft-cp">Made with ❤ — Muhammad Thaha &amp; Fathima Nazeer 2026</p>
