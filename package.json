@@ -1,7 +1,7 @@
 {
-  "name": "wedding-ashfaque-rafna",
+  "name": "wedding-thaha-fathima",
   "version": "1.0.0",
-  "description": "Wedding Invitation - Ashfaque Ahammad & Rafna Fathima",
+  "description": "Wedding Invitation - Muhammad Thaha & Fathima Nazeer",
   "scripts": {
     "start": "node server.js",
     "dev": "node server.js"
